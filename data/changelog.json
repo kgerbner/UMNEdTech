@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "date": "2026-11-30T23:50:34+00:00",
+      "policy_id": "link-fix",
+      "description": "Link updated to its new permanent address: https://nebraska.edu/services/canvas/ -> https://www.nebraska.edu/services/canvas/",
+      "url": "https://www.nebraska.edu/services/canvas/"
+    },
+    {
+      "date": "2026-11-30T23:50:34+00:00",
+      "policy_id": "link-fix",
+      "description": "Dead link replaced with its archived copy: https://mndaily.com/city/umn-developing-proposal-to-retire-lifelong-emails/03/03/2023/snoadmin/",
+      "url": "http://web.archive.org/web/20260423222235/https://mndaily.com/city/umn-developing-proposal-to-retire-lifelong-emails/03/03/2023/snoadmin/"
+    },
+    {
+      "date": "2026-11-30T23:50:34+00:00",
+      "policy_id": "link-fix",
+      "description": "Dead link replaced with its archived copy: https://mndaily.com/campus/googles-generative-ai-tool-now-available-for-umn-systemwide-use/07/30/2025/eicmndaily-com/",
+      "url": "http://web.archive.org/web/20260402092254/https://mndaily.com/campus/googles-generative-ai-tool-now-available-for-umn-systemwide-use/07/30/2025/eicmndaily-com/"
+    },
+    {
+      "date": "2026-11-30T23:50:29+00:00",
+      "policy_id": "purchasing-policy",
+      "description": "Change detected on: Purchasing Goods and Services policy (contract/procurement rule changes)",
+      "url": "https://policy.umn.edu/finance/purchasing"
+    },
+    {
+      "date": "2026-11-30T23:50:29+00:00",
+      "policy_id": "regents-meeting-materials",
+      "description": "Change detected on: Board of Regents meeting materials (new dockets — where $5M+ contract approvals appear)",
+      "url": "https://regents.umn.edu/meeting-materials"
+    },
+    {
+      "date": "2026-11-30T23:50:29+00:00",
+      "policy_id": "digital-access-policy",
+      "description": "Change detected on: Digital accessibility policy (enforceable April 2027)",
+      "url": "https://policy.umn.edu/it/digitalaccess"
+    },
+    {
       "date": "2026-11-23T22:19:52+00:00",
       "policy_id": "link-fix",
       "description": "Link updated to its new permanent address: https://tech.msu.edu/technology/ai/services/ -> https://tech.msu.edu/technology/ai/",
